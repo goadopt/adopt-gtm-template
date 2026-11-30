@@ -2,9 +2,11 @@ homepage: "https://www.goadopt.io"
 documentation: "https://github.com/goadopt/adopt-gtm-template#adopt-gtm-template"
 versions:
   # Latest version
+  - sha: 9f35ed27cc62330a9e597808d4cb824df2e12e8d
+    changeNotes: adoptConsentMode reader skips entries without a value, so a stored {} denies every signal and the template completes.
+  # Old versions
   - sha: e415df83121e30733ce08669de840919e0e5895d
     changeNotes: security_storage default follows the configured value (no longer forced to granted); universal block denies security_storage; template tests.
-  # Old versions
   - sha: 0dced149640556cbb17fa2f1ecb8584edf480b8c
     changeNotes: small fixes;
   - sha: 5ffb7db82ac3a05a6de333de209da82940b62e66
